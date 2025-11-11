@@ -1,0 +1,64 @@
+.login-form {
+  max-width: 350px;
+  margin: 60px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fdfdfd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.login-form input:focus {
+  border: 1px solid #2e7d32;
+  box-shadow: 0 0 5px rgba(46, 125, 50, 0.3);
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.3s;
+}
+
+.login-form button:hover {
+  background: #1b5e20;
+}
+form p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+form p button {
+  background: none;
+  border: none;
+  color: #4caf50;
+  font-weight: bold;
+  cursor: pointer;
+}
+h4 {
+  color: rgb(4, 58, 4);
+}

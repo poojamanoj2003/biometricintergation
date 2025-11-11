@@ -1,0 +1,70 @@
+.biometric-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.biometric-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.biometric-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.biometric-form input:focus {
+  border: 1px solid #4caf50;
+}
+
+.biometric-form button {
+  padding: 12px;
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.biometric-form button:hover {
+  background: #43a047;
+}
+
+.message {
+  margin: 10px 0;
+  color: green;
+  font-weight: bold;
+}
+
+.biometric-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.biometric-table th,
+.biometric-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.biometric-table th {
+  background: #4caf50;
+  color: white;
+}
+
+.biometric-table tr:nth-child(even) {
+  background: #f2f2f2;
+}
